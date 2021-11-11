@@ -9,7 +9,7 @@ The voltages you will be working with will come primarily from the external batt
 Here we will list the most commonly used electrical components and tools we use when making our robots.
 ### Breadboard-
 This is the easiest way to arrange the components and manage the connections you use on your robot.
-![Breadboard Diagram](https://github.com/sameerkhan7/PSU-Robotics-Club/blob/master/resources/Breadboard%20Diagram.jpg)
+![Breadboard Diagram](https://github.com/sameerkhan7/Penn-State-Robotics-Club/blob/master/resources/Breadboard%20Diagram.jpg)
 
 In the image above you can see that the buses on the top and bottom row are all electrically connected in rows while the inner buses are connected in columns with the exceptions of some breaks. This means that any kind of signal or voltage sent into one bus of a connected row or column will be received and accessible by all the other buses in the same row or column. This is especially important when needing to organize LEDs, sensors and specific voltages that need to be distributed. The top and bottom rows are usually reserved for ground and VCC, the two main voltages need to power a component.
  
@@ -18,14 +18,14 @@ In the image above you can see that the buses on the top and bottom row are all 
 
 Breadboard Example:
 
-![Breadboard Example](https://github.com/sameerkhan7/PSU-Robotics-Club/blob/master/resources/basic-LED-circuit.jpg)
+![Breadboard Example](https://github.com/sameerkhan7/Penn-State-Robotics-Club/blob/master/resources/basic-LED-circuit.jpg)
 
 In this example you can see the battery sending its red voltage wire to the `+` buses and the black ground wire going to the `-` buses. You can also see the LED and resistor connected in some connected buses and carrying current between them. **Rule of thumb**- you usually do not want to put two pins of a component in the same bus as that will short them, this is especially true for LEDs and two pin items.
 
 ### LED-
 These are one of the most basic circuit components. They produce light when sufficient power is given to its pins.
 
-![LED Diagram](https://github.com/sameerkhan7/PSU-Robotics-Club/blob/master/resources/LED_Polarity_Diagram.png)
+![LED Diagram](https://github.com/sameerkhan7/Penn-State-Robotics-Club/blob/master/resources/LED_Polarity_Diagram.png)
 
 To wire up an LED, the longer `+` pin will be connected to your voltage source and the smaller `-` pin. Another component commonly used with LEDs are resistors. Since small LEDs are sensitive devices, the amount of voltage and current should not exceed its specified limits. Resistors have the ability to limit the current in the circuit and make them ideal for regulating LEDs. You will have to connect them in series to achieve this. This circuit can be seen in the breadboard example. A resistor of 220 ohms or more is usually enough for our uses.
 
@@ -86,7 +86,7 @@ void loop()
 ```
 
 ### Circuit:
-![LED Train Circuit](https://github.com/sameerkhan7/PSU-Robotics-Club/blob/master/resources/LED%20Train%20Circuit.png)
+![LED Train Circuit](https://github.com/sameerkhan7/Penn-State-Robotics-Club/blob/master/resources/LED%20Train%20Circuit.png)
 
 
 
