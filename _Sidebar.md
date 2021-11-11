@@ -17,7 +17,7 @@
 
 [home]: https://github.com/sameerkhan7/Penn-State-Robotics-Club/wiki
 [examples]: https://github.com/sameerkhan7/Penn-State-Robotics-Club/tree/master/codeExamples
-[arduino coding basics]: https://github.com/sameerkhan7/Penn-State-Rpobotics-Club/wiki/Arduino-Coding-Basics
+[arduino coding basics]: https://github.com/sameerkhan7/Penn-State-Robotics-Club/wiki/Arduino-Coding-Basics
 [electrical coding basics]: https://github.com/sameerkhan7/Penn-State-Robotics-Club/wiki/Electrical-Circuits-Basics
 [dc motors]: https://github.com/sameerkhan7/Penn-State-Robotics-Club/wiki/DC-Motors
 [servo motors]: https://github.com/sameerkhan7/Penn-State-Robotics-Club/wiki/Servo-Motors
