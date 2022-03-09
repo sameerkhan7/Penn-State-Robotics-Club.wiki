@@ -8,8 +8,6 @@ Traditional DC motors are the basis of movement for your robot. The are 2 wired 
 ## How to Interface with Motors
 We provide power to these motors using motor drivers. The specific motor driver we use is the L298N, a two motor driver that also has the capabilities to output `5V` to power the Arduino. Below is a pin layout of the L298N.
 
-**NOTE: Make sure to connect the 5V pin to the Arduino for code to work properly**
-
 ![L298N Module Pinout](https://github.com/sameerkhan7/Penn-State-Robotics-Club/blob/master/resources/L298N-Module-Pinout.jpg)
 
 ## Circuit Setup
@@ -36,13 +34,15 @@ Connections(Refer to L298N Layout for specific pin names):
 
 `12V` and `GND` -> `+`(Red) and `-`(Black) terminals of the battery respectively
 
+`GND` -> any `GND` on the Arduino. There will be two connections from here
+
 `5V` -> `Vin` of Arduino
 
 **IMPORTANT NOTES**
 
 **UNPLUG THE BATTERY WHEN MAKING CONNECTIONS TO THE MOTOR DRIVER**
 
-**Make sure to connect the 5V pin to the Arduino for code to work properly**
+**Make sure to connect the `5V` and `GND` pin to the Arduino for code to work properly**
 
 ## Code
 
