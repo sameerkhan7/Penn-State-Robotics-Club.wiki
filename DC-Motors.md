@@ -191,12 +191,12 @@ analogWrite(MOTOR2_ENABLE, 0);
 
 ```c
 // Initialize all motor driver pins
-  const int MOTOR1_FORWARD = 9; // IN 1
-  const int MOTOR1_BACKWARD = 8; // IN 2
-  const int MOTOR1_ENABLE = 10; // ENA
-  const int MOTOR2_FORWARD = 7; // IN 3
-  const int MOTOR2_BACKWARD = 6; // IN 4
-  const int MOTOR2_ENABLE = 5; // ENB
+const int MOTOR1_FORWARD = 9; // IN 1
+const int MOTOR1_BACKWARD = 8; // IN 2
+const int MOTOR1_ENABLE = 10; // ENA
+const int MOTOR2_FORWARD = 7; // IN 3
+const int MOTOR2_BACKWARD = 6; // IN 4
+const int MOTOR2_ENABLE = 5; // ENB
 
 void setup() {
   
